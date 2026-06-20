@@ -1,0 +1,94 @@
+[
+  {
+    "id": "ASM-001",
+    "contractorId": "CTR-003",
+    "contractorName": "PQR Engineering",
+    "project": "Irrigation Gate Repair",
+    "assessmentDate": "2025-12-08",
+    "assessor": "Eng. Priya Senanayake",
+    "riskFactors": {
+      "financialCapability": "High",
+      "technicalCapability": "High",
+      "resourceAvailability": "Medium",
+      "projectProgress": "High",
+      "managementCapability": "Medium"
+    },
+    "riskScore": 13,
+    "riskLevel": "High",
+    "recommendations": [
+      "Immediate intervention required — assign senior monitoring team",
+      "Require corrective action plan within 14 days",
+      "Consider contract suspension pending financial audit",
+      "Increase site inspection frequency to twice weekly"
+    ],
+    "status": "Completed"
+  },
+  {
+    "id": "ASM-002",
+    "contractorId": "CTR-001",
+    "contractorName": "ABC Construction",
+    "project": "Tank Rehabilitation",
+    "assessmentDate": "2025-11-20",
+    "assessor": "Eng. Priya Senanayake",
+    "riskFactors": {
+      "financialCapability": "Medium",
+      "technicalCapability": "Low",
+      "resourceAvailability": "Medium",
+      "projectProgress": "Medium",
+      "managementCapability": "Low"
+    },
+    "riskScore": 8,
+    "riskLevel": "Medium",
+    "recommendations": [
+      "Schedule monthly progress review meetings",
+      "Verify technical staff qualifications on site",
+      "Monitor cash flow statements quarterly"
+    ],
+    "status": "Completed"
+  },
+  {
+    "id": "ASM-003",
+    "contractorId": "CTR-004",
+    "contractorName": "Delta Construction",
+    "project": "Water Distribution Project",
+    "assessmentDate": "2025-11-15",
+    "assessor": "Eng. Kasun Ratnayake",
+    "riskFactors": {
+      "financialCapability": "Medium",
+      "technicalCapability": "Medium",
+      "resourceAvailability": "Medium",
+      "projectProgress": "Medium",
+      "managementCapability": "Medium"
+    },
+    "riskScore": 10,
+    "riskLevel": "Medium",
+    "recommendations": [
+      "Maintain standard monitoring schedule",
+      "Review resource deployment against project timeline",
+      "Conduct mid-project technical review"
+    ],
+    "status": "Completed"
+  },
+  {
+    "id": "ASM-004",
+    "contractorId": "CTR-002",
+    "contractorName": "XYZ Builders",
+    "project": "Canal Development",
+    "assessmentDate": "2025-12-01",
+    "assessor": "Eng. Kasun Ratnayake",
+    "riskFactors": {
+      "financialCapability": "Low",
+      "technicalCapability": "Low",
+      "resourceAvailability": "Low",
+      "projectProgress": "Medium",
+      "managementCapability": "Low"
+    },
+    "riskScore": 6,
+    "riskLevel": "Low",
+    "recommendations": [
+      "Continue routine monitoring — no immediate action required",
+      "Maintain quarterly assessment schedule"
+    ],
+    "status": "Completed"
+  }
+]

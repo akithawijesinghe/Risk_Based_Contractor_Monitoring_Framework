@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alerts – RCMF</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>tailwind.config={theme:{extend:{colors:{'gov-blue':{600:'#2563eb',700:'#1d4ed8',800:'#1e40af',900:'#1e3a5f'}}}}}</script>
+</head>
+<body class="bg-gray-100">
+  <div class="sidebar-overlay no-print" id="sidebar-overlay"></div>
+  <aside id="sidebar" class="fixed top-0 left-0 z-50 h-full w-64 bg-gov-blue-900 transform -translate-x-full lg:translate-x-0 transition-transform duration-200 no-print">
+    <div class="flex items-center justify-between p-4 border-b border-white/10">
+      <div class="flex items-center gap-3"><div class="w-9 h-9 bg-gov-blue-600 rounded-lg flex items-center justify-center"><svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></div><div><span class="text-white font-bold text-sm">RCMF</span><p class="text-blue-300 text-xs">Irrigation Monitoring</p></div></div>
+      <button id="sidebar-close" class="lg:hidden text-white/70"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+    </div>
+    <nav class="p-3 space-y-1">
+      <a href="dashboard.html" class="sidebar-link"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>Dashboard</a>
+      <a href="contractors.html" class="sidebar-link"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>Contractors</a>
+      <a href="assessment.html" class="sidebar-link"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>Assessment</a>
+      <a href="alerts.html" class="sidebar-link active"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>Alerts</a>
+      <a href="reports.html" class="sidebar-link"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>Reports</a>
+    </nav>
+    <div class="absolute bottom-0 left-0 right-0 p-4 border-t border-white/10"><div id="sidebar-user" class="mb-3"></div><button id="logout-btn" class="w-full text-left text-xs text-blue-300 hover:text-white">Sign Out</button></div>
+  </aside>
+
+  <div class="lg:ml-64">
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-30 no-print">
+      <div class="flex items-center gap-4 px-4 sm:px-6 py-4">
+        <button id="sidebar-toggle" class="lg:hidden text-gray-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <div><h1 class="text-xl font-bold text-gray-900">Early Warning Alerts</h1><p class="text-sm text-gray-500">High-risk contractors and recommended actions</p></div>
+      </div>
+    </header>
+
+    <main class="p-4 sm:p-6">
+      <div id="alert-stats" class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-6">
+        <div class="panel lg:col-span-1">
+          <div class="panel-header"><h2 class="font-semibold text-gray-900">High Risk Contractors</h2></div>
+          <div class="p-4" id="high-risk-contractors"></div>
+        </div>
+        <div class="lg:col-span-2">
+          <div class="panel mb-4">
+            <div class="p-4">
+              <div class="flex flex-col sm:flex-row gap-3">
+                <input type="text" id="search-alerts" class="form-input flex-1" placeholder="Search alerts...">
+                <select id="filter-severity" class="form-select w-auto"><option value="">All Severities</option><option value="Critical">Critical</option><option value="High">High</option><option value="Medium">Medium</option></select>
+                <select id="filter-status" class="form-select w-auto"><option value="">All Statuses</option><option value="Open">Open</option><option value="In Progress">In Progress</option><option value="Resolved">Resolved</option></select>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-3">
+                <button class="alert-filter-chip filter-chip active" data-status="">All</button>
+                <button class="alert-filter-chip filter-chip" data-status="Open">Open</button>
+                <button class="alert-filter-chip filter-chip" data-status="In Progress">In Progress</button>
+                <button class="alert-filter-chip filter-chip" data-status="Resolved">Resolved</button>
+              </div>
+            </div>
+          </div>
+          <div id="alerts-list"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/alerts.js"></script>
+</body>
+</html>

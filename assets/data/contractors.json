@@ -1,0 +1,122 @@
+[
+  {
+    "id": "CTR-001",
+    "name": "ABC Construction",
+    "project": "Tank Rehabilitation",
+    "contactPerson": "Rajesh Kumar",
+    "phone": "+94 77 123 4567",
+    "email": "contact@abcconstruction.lk",
+    "location": "Anuradhapura",
+    "status": "Active",
+    "contractValue": 12500000,
+    "startDate": "2024-06-01",
+    "endDate": "2025-12-31",
+    "progress": 68,
+    "riskFactors": {
+      "financialCapability": "Medium",
+      "technicalCapability": "Low",
+      "resourceAvailability": "Medium",
+      "projectProgress": "Medium",
+      "managementCapability": "Low"
+    },
+    "riskScore": 8,
+    "riskLevel": "Medium",
+    "lastAssessment": "2025-11-20"
+  },
+  {
+    "id": "CTR-002",
+    "name": "XYZ Builders",
+    "project": "Canal Development",
+    "contactPerson": "Sunil Perera",
+    "phone": "+94 71 234 5678",
+    "email": "info@xyzbuilders.lk",
+    "location": "Polonnaruwa",
+    "status": "Active",
+    "contractValue": 8900000,
+    "startDate": "2025-01-15",
+    "endDate": "2026-06-30",
+    "progress": 82,
+    "riskFactors": {
+      "financialCapability": "Low",
+      "technicalCapability": "Low",
+      "resourceAvailability": "Low",
+      "projectProgress": "Medium",
+      "managementCapability": "Low"
+    },
+    "riskScore": 6,
+    "riskLevel": "Low",
+    "lastAssessment": "2025-12-01"
+  },
+  {
+    "id": "CTR-003",
+    "name": "PQR Engineering",
+    "project": "Irrigation Gate Repair",
+    "contactPerson": "Nimal Fernando",
+    "phone": "+94 76 345 6789",
+    "email": "admin@pqreng.lk",
+    "location": "Kurunegala",
+    "status": "Under Review",
+    "contractValue": 4200000,
+    "startDate": "2024-09-01",
+    "endDate": "2025-08-31",
+    "progress": 45,
+    "riskFactors": {
+      "financialCapability": "High",
+      "technicalCapability": "High",
+      "resourceAvailability": "Medium",
+      "projectProgress": "High",
+      "managementCapability": "Medium"
+    },
+    "riskScore": 13,
+    "riskLevel": "High",
+    "lastAssessment": "2025-12-08"
+  },
+  {
+    "id": "CTR-004",
+    "name": "Delta Construction",
+    "project": "Water Distribution Project",
+    "contactPerson": "Kamal Silva",
+    "phone": "+94 72 456 7890",
+    "email": "projects@deltacon.lk",
+    "location": "Mahaweli Zone B",
+    "status": "Active",
+    "contractValue": 18700000,
+    "startDate": "2024-03-10",
+    "endDate": "2026-03-09",
+    "progress": 55,
+    "riskFactors": {
+      "financialCapability": "Medium",
+      "technicalCapability": "Medium",
+      "resourceAvailability": "Medium",
+      "projectProgress": "Medium",
+      "managementCapability": "Medium"
+    },
+    "riskScore": 10,
+    "riskLevel": "Medium",
+    "lastAssessment": "2025-11-15"
+  },
+  {
+    "id": "CTR-005",
+    "name": "Future Engineering",
+    "project": "Reservoir Improvement",
+    "contactPerson": "Anura Wijesinghe",
+    "phone": "+94 70 567 8901",
+    "email": "office@futureeng.lk",
+    "location": "Ampara",
+    "status": "Active",
+    "contractValue": 6500000,
+    "startDate": "2025-04-01",
+    "endDate": "2026-03-31",
+    "progress": 91,
+    "riskFactors": {
+      "financialCapability": "Low",
+      "technicalCapability": "Medium",
+      "resourceAvailability": "Low",
+      "projectProgress": "Low",
+      "managementCapability": "Low"
+    },
+    "riskScore": 6,
+    "riskLevel": "Low",
+    "lastAssessment": "2025-12-05"
+  }
+]

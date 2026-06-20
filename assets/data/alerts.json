@@ -1,0 +1,87 @@
+[
+  {
+    "id": "ALT-001",
+    "contractorId": "CTR-003",
+    "contractorName": "PQR Engineering",
+    "project": "Irrigation Gate Repair",
+    "type": "High Risk Classification",
+    "severity": "Critical",
+    "riskScore": 13,
+    "message": "PQR Engineering has been classified as HIGH RISK. Multiple risk factors exceed acceptable thresholds.",
+    "recommendedActions": [
+      "Conduct immediate site inspection and progress audit",
+      "Require updated financial statements within 7 days",
+      "Assign dedicated project monitoring officer",
+      "Review contract termination clauses with legal team"
+    ],
+    "timestamp": "2025-12-08T10:30:00Z",
+    "status": "Open"
+  },
+  {
+    "id": "ALT-002",
+    "contractorId": "CTR-001",
+    "contractorName": "ABC Construction",
+    "project": "Tank Rehabilitation",
+    "type": "Progress Delay Warning",
+    "severity": "High",
+    "riskScore": 8,
+    "message": "Project progress at 68% with 3 months remaining. Medium risk score requires enhanced monitoring.",
+    "recommendedActions": [
+      "Schedule weekly progress review meetings",
+      "Verify resource allocation against project plan",
+      "Request revised milestone schedule"
+    ],
+    "timestamp": "2025-12-07T14:00:00Z",
+    "status": "Open"
+  },
+  {
+    "id": "ALT-003",
+    "contractorId": "CTR-004",
+    "contractorName": "Delta Construction",
+    "project": "Water Distribution Project",
+    "type": "Resource Availability Alert",
+    "severity": "Medium",
+    "riskScore": 10,
+    "message": "All risk factors rated Medium. Cumulative score indicates moderate concern for large-scale project.",
+    "recommendedActions": [
+      "Monitor equipment and labour deployment weekly",
+      "Cross-check subcontractor compliance records",
+      "Conduct mid-term technical capability review"
+    ],
+    "timestamp": "2025-12-06T09:15:00Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "ALT-004",
+    "contractorId": "CTR-003",
+    "contractorName": "PQR Engineering",
+    "project": "Irrigation Gate Repair",
+    "type": "Financial Capability Warning",
+    "severity": "Critical",
+    "riskScore": 13,
+    "message": "Financial capability rated HIGH RISK. Contractor may lack liquidity to complete gate repair works.",
+    "recommendedActions": [
+      "Request bank guarantee verification",
+      "Withhold next payment until financial audit complete",
+      "Evaluate alternative contractor contingency plan"
+    ],
+    "timestamp": "2025-12-05T16:45:00Z",
+    "status": "Open"
+  },
+  {
+    "id": "ALT-005",
+    "contractorId": "CTR-001",
+    "contractorName": "ABC Construction",
+    "project": "Tank Rehabilitation",
+    "type": "Technical Review Required",
+    "severity": "Medium",
+    "riskScore": 8,
+    "message": "Technical capability assessment flagged for follow-up during next monitoring cycle.",
+    "recommendedActions": [
+      "Arrange independent technical audit",
+      "Review quality assurance documentation"
+    ],
+    "timestamp": "2025-12-04T11:20:00Z",
+    "status": "In Progress"
+  }
+]

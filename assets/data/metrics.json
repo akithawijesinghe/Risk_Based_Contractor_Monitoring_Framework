@@ -1,0 +1,32 @@
+{
+  "summary": {
+    "totalContractors": 5,
+    "activeProjects": 5,
+    "highRiskCount": 1,
+    "mediumRiskCount": 2,
+    "lowRiskCount": 2,
+    "openAlerts": 3,
+    "avgRiskScore": 8.6,
+    "totalContractValue": 50400000
+  },
+  "riskDistribution": {
+    "Low": 2,
+    "Medium": 2,
+    "High": 1
+  },
+  "projectProgress": {
+    "labels": ["Tank Rehab.", "Canal Dev.", "Gate Repair", "Water Dist.", "Reservoir"],
+    "values": [68, 82, 45, 55, 91]
+  },
+  "riskByProject": {
+    "labels": ["Tank Rehab.", "Canal Dev.", "Gate Repair", "Water Dist.", "Reservoir"],
+    "scores": [8, 6, 13, 10, 6]
+  },
+  "recentActivity": [
+    { "action": "High risk assessment completed", "contractor": "PQR Engineering", "time": "2 hours ago" },
+    { "action": "Early warning alert generated", "contractor": "PQR Engineering", "time": "5 hours ago" },
+    { "action": "Risk assessment submitted", "contractor": "ABC Construction", "time": "1 day ago" },
+    { "action": "Progress review scheduled", "contractor": "Delta Construction", "time": "2 days ago" },
+    { "action": "Low risk confirmed", "contractor": "Future Engineering", "time": "3 days ago" }
+  ]
+}
